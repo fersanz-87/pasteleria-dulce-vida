@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream-50: #fefdfb;
+  --color-cream-100: #fdf8f0;
+  --color-cream-200: #faf0de;
+  --color-cream-300: #f5e4c8;
+  --color-cream-400: #edd5a8;
+  --color-cream-500: #e3c48a;
+
+  --color-rose-50: #fff5f7;
+  --color-rose-100: #ffe0e6;
+  --color-rose-200: #ffc2d1;
+  --color-rose-300: #ff9bb3;
+  --color-rose-400: #ff7096;
+  --color-rose-500: #e84d7a;
+  --color-rose-600: #c73a63;
+  --color-rose-700: #a62d50;
+
+  --color-gold-50: #fffdf5;
+  --color-gold-100: #fef6d8;
+  --color-gold-200: #fdeaaa;
+  --color-gold-300: #fcd97a;
+  --color-gold-400: #f5c342;
+  --color-gold-500: #d4a72c;
+  --color-gold-600: #b08a1e;
+
+  --color-berry-50: #fdf2f5;
+  --color-berry-100: #f9dce4;
+  --color-berry-200: #f0b3c7;
+  --color-berry-300: #e488a8;
+  --color-berry-400: #d45d88;
+  --color-berry-500: #b8446e;
+  --color-berry-600: #9a3459;
+  --color-berry-700: #7a2847;
+  --color-berry-800: #5e1f37;
+
+  --font-heading: "Playfair Display", serif;
+  --font-accent: "Dancing Script", cursive;
+  --font-body: "Nunito", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  color: #3d2c2e;
+  background-color: var(--color-cream-50);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cream-100);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-rose-300);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-rose-400);
+}
